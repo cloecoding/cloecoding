@@ -1,0 +1,86 @@
+💻 Diego Espinosa Krebs
+
+Full-Stack Developer | Automatización & IA aplicada
+
+🎪 Artista circense de profesión y desarrollador full-stack con formación en Codecademy (Frontend: React, Redux, HTML, CSS, JS | Backend: Node.js, Express.js | DB: SQL, MongoDB).
+Actualmente me enfoco en automatización de procesos con herramientas como n8n, APIs e IA, aplicadas a negocios reales.
+
+Busco aportar valor como developer junior con plus en automatización, combinando un enfoque técnico sólido con la creatividad y disciplina de mi experiencia artística.
+
+⚡ Tech Stack
+
+Frontend: React, Redux, HTML, CSS, JavaScript
+
+Backend: Node.js, Express.js, REST APIs
+
+Databases: PostgreSQL, SQLite, MongoDB
+
+Testing: Jest, Mocha, Chai, TDD
+
+DevOps & Tools: Git/GitHub, Render, Vercel, n8n, OpenAI APIs
+
+🚀 Proyectos Destacados
+Ravenous (React + API Yelp)
+
+Aplicación estilo Yelp para búsqueda de restaurantes.
+
+Stack: React, API REST.
+
+Lo que demuestra: consumo de APIs, manejo de estado.
+
+Repositorio
+ | Demo
+
+X-Press Publishing (Express + SQLite)
+
+Backend para una app editorial con CRUD completo.
+
+Stack: Express.js, SQLite.
+
+Lo que demuestra: rutas REST, bases de datos relacionales.
+
+Repositorio
+
+Gold Medal Metrics (SQL + Node)
+
+Consultas avanzadas para ranking olímpico.
+
+Stack: Node.js, SQL.
+
+Lo que demuestra: optimización de queries, lógica backend.
+
+Repositorio
+
+Quote Keeper (TDD + Mongo/Mongoose)
+
+Aplicación para guardar citas, desarrollada con TDD.
+
+Stack: MongoDB, Node.js, Mongoose, Mocha/Chai.
+
+Lo que demuestra: testing, persistencia de datos.
+
+Repositorio
+
+🤖 Sección Especial: Automatización (n8n + IA)
+
+Workflows y demos prácticos:
+
+API_test_con_Perplexity → integración de consultas con modelo de IA.
+
+chatgpt_attempt → pruebas de generación de texto con API de OpenAI.
+
+Customer_support_workflow → automatización de soporte al cliente.
+
+FIRECRAWL → scraping/extracción de datos automatizada.
+
+Linkedin_Content_Creator_Workflow → creación automática de contenido para LinkedIn.
+
+RAG_pipeline__chatbot → chatbot con pipeline RAG (Recuperación + Generación).
+
+My_workflow_2 (1/2) → experimentos de integración y testing.
+
+📩 Contacto
+
+diesk.93@gmail.com
+
+✉️ diesk.93@gmail.com
